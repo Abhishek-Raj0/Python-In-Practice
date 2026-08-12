@@ -93,7 +93,7 @@ for dir in tests/${FILTER}*/; do
   for input in "$dir"*.in; do
     [ -f "$input" ] || continue
     expected="${input%.in}.out"
-    actual="$(run_one "$input")"
+    actual="$(run_one "$input" | tr -d '\r')"
     if [ "$actual" = "$(cat "$expected")" ]; then
       pass=$((pass+1)); echo "PASS  $input"
     else
