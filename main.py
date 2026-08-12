@@ -1,6 +1,6 @@
 n = int(input())
 nums = [int(input()) for _ in range(n)]
-# Find and print the second largest unique value
-unique_nums = set(nums)
-final = sorted(unique_nums, reverse = True)
-print(final[1])
+# Use a comprehension to filter the evens and double each
+evens = [x * 2 for x in nums if x % 2 == 0]
+for e in evens:
+    print(e)
