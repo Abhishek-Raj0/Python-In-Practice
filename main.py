@@ -1,11 +1,10 @@
-def is_palindrome(text):
-    # Return True if text is a palindrome (case-insensitive, ignoring spaces)
+def average(*nums):
+    # Return the average of the numbers (handle empty case)
     pass
-    cleaned = text.lower().replace(" ", "")
-    return cleaned == cleaned[::-1]
-
-text = input()
-# Print 'yes' or 'no' based on is_palindrome(text)
-
-
-print("yes" if is_palindrome(text) else "no")
+    if not nums:
+        return 0
+    return sum (nums) / len (nums)
+n = int(input())
+nums = [float(input()) for _ in range(n)]
+# Call average(*nums) and print rounded to 2 decimal places
+print(round(average(*nums), 2))
