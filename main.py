@@ -1,9 +1,9 @@
-n = int(input())
-entries = []
-for _ in range(n):
-    parts = input().split()
-    entries.append((parts[0], int(parts[1])))
-
-# Sort by score descending and print names one per line
-for name, grade in (sorted(entries, key=lambda e: e[1], reverse=True)):
-    print(name)
+try:
+    a = int(input())
+    b = int(input())
+    # Perform division safely and print the result rounded to 2 decimals
+    print(round(a / b, 2))
+except ValueError:
+    print("invalid input")
+except ZeroDivisionError:
+    print("cannot divide by zero")
