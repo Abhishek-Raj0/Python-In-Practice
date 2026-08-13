@@ -1,6 +1,11 @@
 n = int(input())
 nums = [int(input()) for _ in range(n)]
-# Use a comprehension to filter the evens and double each
-evens = [x * 2 for x in nums if x % 2 == 0]
-for e in evens:
-    print(e)
+
+# Hint: write a function that returns a tuple (min, max),
+# then unpack and print each on its own line.
+def min_max (nums):
+  return min(nums), max(nums)
+
+low,high = min_max(nums)
+print(low)
+print(high)
