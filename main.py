@@ -1,11 +1,7 @@
-n = int(input())
-nums = [int(input()) for _ in range(n)]
-
-# Hint: write a function that returns a tuple (min, max),
-# then unpack and print each on its own line.
-def min_max (nums):
-  return min(nums), max(nums)
-
-low,high = min_max(nums)
-print(low)
-print(high)
+text = input()
+# Count word frequencies and print each in first-seen order
+counts = {}
+for word in text.split():
+  counts[word] = counts.get(word, 0) + 1
+for word, count in counts.items():
+    print(word, count)
