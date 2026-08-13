@@ -1,10 +1,9 @@
-def average(*nums):
-    # Return the average of the numbers (handle empty case)
-    pass
-    if not nums:
-        return 0
-    return sum (nums) / len (nums)
 n = int(input())
-nums = [float(input()) for _ in range(n)]
-# Call average(*nums) and print rounded to 2 decimal places
-print(f"{average(*nums):.2f}")
+entries = []
+for _ in range(n):
+    parts = input().split()
+    entries.append((parts[0], int(parts[1])))
+
+# Sort by score descending and print names one per line
+for name, grade in (sorted(entries, key=lambda e: e[1], reverse=True)):
+    print(name)
