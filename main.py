@@ -1,15 +1,9 @@
-def validate_age(years):
-    # Raise ValueError with the right message; otherwise return years
-    pass
-    if years < 0:
-        raise ValueError("age must be non-negative")
-    if years > 150:
-        raise ValueError("age too large")
-    return years
-
-years = int(input())
-try:
-    validate_age(years)
-    print("age ok")
-except ValueError as e:
-    print(e)
+header = input().split(",")
+n = int(input())
+# Read N data rows, parse the last column as float, print the average to 2 decimals
+total = 0
+for _ in range(n):
+    row = input().split(",")
+    total += float(row[-1])
+average = total / n
+print(f"{average:.2f}")
